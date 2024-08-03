@@ -1,0 +1,23 @@
+[
+  {
+    "id": "Srinivash",
+    "name": "Srinivash",
+    "pass": "pass",
+    "std": "12-B",
+    "idno": "12245"
+  },
+  {
+    "id": "Leo Anand",
+    "name": "Leo Anand J",
+    "pass": "pass",
+    "std": "Physics-Teacher",
+    "idno": "00001"
+  },
+  {
+    "id": "//",
+    "name": "Srinivash-Developer",
+    "pass": "//",
+    "std": "Developer",
+    "idno": "#1"
+  }
+]
