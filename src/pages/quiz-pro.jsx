@@ -75,7 +75,7 @@ const Quizpro = () => {
       navigate("/");
       return;
     }
-    fetch("src/json/data.json")
+    fetch("./src/json/data.json")
       .then((response) => response.json())
       .then((data) => {
         console.log("Fetched data:", data); // Debug log
