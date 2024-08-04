@@ -8,9 +8,9 @@
     "dev": "vite --host",
     "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0",
     "preview": "vite preview",
-    "build": "npm run generate-html && vite build",
- "generate-html": "mkdir -p dist && cp index.html dist/" 
-  },
+    "build": "npm run generate-html && vite build"
+
+  }, 
   "dependencies": {
     "react": "^18.2.0",
     "react-countup": "^6.5.3",
