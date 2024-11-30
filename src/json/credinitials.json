@@ -6,6 +6,14 @@
     "std": "12-B",
     "idno": "12245"
   },
+
+    {
+    "id": "Jaikumar",
+    "name": "Jaikumar Physics Vathi",
+    "pass": "pass",
+    "std": "Teacher",
+    "idno": "#001"
+  },
   {
     "id": "Leo Anand",
     "name": "Leo Anand J",
